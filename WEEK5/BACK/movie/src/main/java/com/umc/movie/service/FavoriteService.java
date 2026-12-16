@@ -39,6 +39,13 @@ public class FavoriteService {
                     "FAVORITE409_1",
                     "이미 즐겨찾기한 영화입니다."
             );
+        }        if (favoriteRepository.existsByMember_MemberIdAndMovieId(
+                memberId, request.movieId())) {
+            throw new ApiException(
+                    HttpStatus.CONFLICT,
+                    "FAVORITE409_1",
+                    "이미 즐겨찾기한 영화입니다."
+            );
         }
 
         Favorite favorite = Favorite.builder()

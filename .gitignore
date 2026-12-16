@@ -4,3 +4,24 @@ dist/
 .env.*
 !.env.example
 .idea/
+# Gradle
+**/.gradle/
+**/build/
+
+# Node.js and Next.js
+**/node_modules/
+**/.next/
+**/out/
+**/.vercel/
+
+# Environment and secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/application-local.yml
+**/*.pem
+
+# IDE
+**/.idea/
+**/.vscode/
+**/.DS_Store
